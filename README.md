@@ -1,18 +1,6 @@
 # Haven Steam Library
 
-Haven Steam Library — Steam kütüphanesi yöneticisi (OpenSteamTool tabanlı).
-
-## Depo yapısı
-
-```
-opensteamtool/
-  pattern/steamclient/<steamclient64.dll sha256>.toml
-  pattern/steamui/<steamui.dll sha256>.toml
-  ipc/steamclient/<steamclient64.dll sha256>.toml
-```
-
-Her TOML dosyası, adında yazan SHA-256'ya sahip Steam DLL'i için gereken
-fonksiyon adreslerini (RVA) ve imzaları içerir.
+Haven Steam Library — Steam kütüphanesi yöneticisi.
 
 ## Otomatik güncelleme
 
